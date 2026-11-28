@@ -31,3 +31,8 @@ example `images/`) and reference them with relative paths such as
 
 - `vercel.json` and `robots.txt` keep search engines from indexing this demo
   site. Please leave them in place.
+
+## Changing the look
+
+Colours and fonts are set at the top of `styles.css` (the block marked
+"Change the look here"). Change a value there and it updates everywhere.

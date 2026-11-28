@@ -3,17 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kinderwerkstatt Lindenhof – Basteln, Töpfern & Werken für Kinder in Wien</title>
-  <meta name="description" content="Kreativkurse für Kinder von 4 bis 12 Jahren in Wien-Neubau: Töpfern, Holzwerkstatt, Malen und Geburtstagsfeiern.">
+  <title>Kinderwerkstatt Lindenhof – Töpfern, Holzwerkstatt & Malen für Kinder in Wien</title>
+  <meta name="description" content="Kreativkurse für Kinder von 4 bis 12 Jahren in Wien-Neubau: Töpfern, Holzwerkstatt, Malen und Kindergeburtstage. Kleine Gruppen, echtes Werkzeug.">
   <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f6efe3">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Nunito:wght@400;600;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Kinderwerkstatt Lindenhof",
-    "description": "Kreativkurse für Kinder von 4 bis 12 Jahren: Töpfern, Holzwerkstatt, Malen und Kindergeburtstage.",
+    "description": "Kreativkurse für Kinder von 4 bis 12 Jahren: Töpfern, Holzwerkstatt, Malen und Kindergeburtstage in Wien-Neubau.",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Lindengasse 12",
@@ -29,61 +33,195 @@
   </script>
 </head>
 <body>
+  <a class="skip" href="#kurse">Zu den Kursen</a>
+
   <header class="top">
-    <a class="brand" href="#"><img src="images/logo.svg" alt="" width="40" height="40"> Kinderwerkstatt Lindenhof</a>
-    <nav>
+    <a class="brand" href="#">
+      <img src="images/logo.svg" alt="" width="44" height="44">
+      <span>Kinderwerkstatt<br><em>Lindenhof</em></span>
+    </a>
+    <nav aria-label="Hauptmenü">
       <a href="#kurse">Kurse</a>
+      <a href="#ablauf">Ablauf</a>
       <a href="#geburtstage">Geburtstage</a>
-      <a href="#kontakt">Kontakt</a>
+      <a href="#fragen">Fragen</a>
+      <a class="pill" href="#kontakt">Schnupperstunde</a>
     </nav>
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero">
-      <div>
-        <h1>Hier wird gewerkt, getöpfert und gemalt.</h1>
-        <p>Kreativkurse für Kinder von 4 bis 12 Jahren mitten in Wien-Neubau. Kleine Gruppen, echtes Werkzeug, viel Zeit zum Ausprobieren.</p>
-        <a class="button" href="#kontakt">Schnupperstunde anfragen</a>
+      <div class="hero-copy">
+        <p class="eyebrow">Kreativwerkstatt für Kinder · Wien-Neubau</p>
+        <h1>Kleine Hände.<br><span class="squiggle">Große Werke.</span></h1>
+        <p class="lead">Bei uns wird getöpfert, gesägt, gedruckt und gemalt – mit echtem Werkzeug, in kleinen Gruppen und mit ganz viel Zeit zum Ausprobieren. Für Kinder von 4 bis 12 Jahren.</p>
+        <div class="actions">
+          <a class="button" href="#kontakt">Schnupperstunde anfragen</a>
+          <a class="link" href="#kurse">Kurse ansehen →</a>
+        </div>
+        <p class="note" aria-hidden="true">Schürzen haben wir genug!</p>
       </div>
-      <img src="images/hero.svg" alt="Kinder an einer Werkbank" width="480" height="360">
+
+      <div class="collage" aria-label="Werkstücke aus unseren Kursen">
+        <figure class="polaroid p1"><img src="images/pottery.svg" alt="Getöpferte Schale mit Punkten" width="220" height="200"><figcaption>Mias erste Schale</figcaption></figure>
+        <figure class="polaroid p2"><img src="images/woodcar.svg" alt="Selbst gebautes Holzauto" width="220" height="200"><figcaption>Rennauto „Blitz"</figcaption></figure>
+        <figure class="polaroid p3"><img src="images/palette.svg" alt="Farbpalette mit Pinsel" width="220" height="200"><figcaption>Samstagsmalerei</figcaption></figure>
+        <div class="sticker s1">seit<br><strong>2014</strong></div>
+        <div class="sticker s2">max.<br><strong>8 Kinder</strong><br>pro Gruppe</div>
+      </div>
     </section>
 
-    <section id="kurse">
-      <h2>Unsere Kurse</h2>
-      <div class="cards">
-        <article>
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>Töpfern</span><span>✺</span><span>Holzwerkstatt</span><span>✺</span><span>Malen</span><span>✺</span><span>Linoldruck</span><span>✺</span><span>Kindergeburtstage</span><span>✺</span><span>Ferienwochen</span><span>✺</span>
+        <span>Töpfern</span><span>✺</span><span>Holzwerkstatt</span><span>✺</span><span>Malen</span><span>✺</span><span>Linoldruck</span><span>✺</span><span>Kindergeburtstage</span><span>✺</span><span>Ferienwochen</span><span>✺</span>
+      </div>
+    </div>
+
+    <!-- COURSES -->
+    <section id="kurse" class="section">
+      <header class="section-head">
+        <p class="eyebrow">Unsere Kurse</p>
+        <h2>Such dir dein Material aus.</h2>
+        <p>Jeder Kurs läuft als Block über ein Semester. Einstieg jederzeit möglich, solange Plätze frei sind.</p>
+      </header>
+
+      <div class="tags">
+        <article class="tag clay">
+          <img src="images/icon-clay.svg" alt="" width="64" height="64">
           <h3>Töpfern</h3>
-          <p>Schalen, Tiere und Fantasiefiguren aus Ton – gebrannt und glasiert zum Mitnehmen. 6–12 Jahre, dienstags 15:00–16:30.</p>
-          <p class="price">8 Einheiten · € 160</p>
+          <p>Schalen, Tiere und Fantasiefiguren aus Ton – gebrannt und glasiert zum Mitnehmen.</p>
+          <dl>
+            <div><dt>Alter</dt><dd>6–12 Jahre</dd></div>
+            <div><dt>Wann</dt><dd>Dienstag 15:00–16:30</dd></div>
+            <div><dt>Preis</dt><dd>8 Einheiten · € 160</dd></div>
+          </dl>
         </article>
-        <article>
+
+        <article class="tag wood">
+          <img src="images/icon-wood.svg" alt="" width="64" height="64">
           <h3>Holzwerkstatt</h3>
-          <p>Sägen, schleifen, nageln: vom Vogelhaus bis zum eigenen Spielzeugauto. 7–12 Jahre, donnerstags 15:00–16:30.</p>
-          <p class="price">8 Einheiten · € 170</p>
+          <p>Sägen, schleifen, nageln: vom Vogelhaus bis zum eigenen Spielzeugauto.</p>
+          <dl>
+            <div><dt>Alter</dt><dd>7–12 Jahre</dd></div>
+            <div><dt>Wann</dt><dd>Donnerstag 15:00–16:30</dd></div>
+            <div><dt>Preis</dt><dd>8 Einheiten · € 170</dd></div>
+          </dl>
         </article>
-        <article>
+
+        <article class="tag paint">
+          <img src="images/icon-paint.svg" alt="" width="64" height="64">
           <h3>Kleine Künstler</h3>
-          <p>Malen mit Fingern, Pinseln und Schwämmen für die Jüngsten, mit Begleitung eines Elternteils. 4–6 Jahre, samstags 10:00–11:00.</p>
-          <p class="price">6 Einheiten · € 96</p>
+          <p>Malen mit Fingern, Pinseln und Schwämmen für die Jüngsten – mit einem Elternteil.</p>
+          <dl>
+            <div><dt>Alter</dt><dd>4–6 Jahre</dd></div>
+            <div><dt>Wann</dt><dd>Samstag 10:00–11:00</dd></div>
+            <div><dt>Preis</dt><dd>6 Einheiten · € 96</dd></div>
+          </dl>
         </article>
       </div>
     </section>
 
-    <section id="geburtstage" class="band">
-      <h2>Kindergeburtstag in der Werkstatt</h2>
-      <p>Zwei Stunden Basteln für bis zu 10 Kinder, inklusive Material und einem Werkstück für jedes Kind. Samstags ab 14:00, ab € 220.</p>
+    <!-- HOW IT WORKS -->
+    <section id="ablauf" class="section steps-wrap">
+      <header class="section-head">
+        <p class="eyebrow">So läuft eine Stunde</p>
+        <h2>Ankommen, loslegen, stolz heimgehen.</h2>
+      </header>
+      <ol class="steps">
+        <li><span class="num">1</span><h3>Ankommen</h3><p>Schürze an, Hände waschen, kurz zeigen, was heute auf der Werkbank liegt.</p></li>
+        <li><span class="num">2</span><h3>Werken</h3><p>Jedes Kind baut sein eigenes Stück. Wir helfen, aber wir machen es nicht für die Kinder.</p></li>
+        <li><span class="num">3</span><h3>Mitnehmen</h3><p>Fertige Werke gehen mit nach Hause – Keramik nach dem Brand eine Woche später.</p></li>
+      </ol>
     </section>
 
-    <section id="kontakt">
-      <h2>Kontakt & Öffnungszeiten</h2>
-      <div class="contact">
-        <p><strong>Kinderwerkstatt Lindenhof</strong><br>Lindengasse 12<br>1070 Wien</p>
-        <p>Telefon: +43 1 234 5678<br>E-Mail: hallo@example.com</p>
-        <p>Di–Fr 14:00–18:30<br>Sa 09:30–13:00</p>
+    <!-- BIRTHDAYS -->
+    <section id="geburtstage" class="section">
+      <div class="ticket">
+        <div class="ticket-main">
+          <p class="eyebrow light">Kindergeburtstag</p>
+          <h2>Feiern mit Sägespänen &amp; Glitzer.</h2>
+          <p>Zwei Stunden Basteln für bis zu 10 Kinder, inklusive Material und einem Werkstück für jedes Kind. Kuchen bringt ihr mit, den Rest machen wir.</p>
+        </div>
+        <div class="ticket-stub">
+          <p>Samstags<br>ab 14:00</p>
+          <p class="big">ab € 220</p>
+          <a class="button light" href="#kontakt">Termin anfragen</a>
+        </div>
       </div>
+    </section>
+
+    <!-- QUOTE + TEAM -->
+    <section class="section duo">
+      <blockquote class="quote">
+        <p>„Unser Sohn hat zum ersten Mal selbst etwas mit einer Säge gebaut. Das Vogelhaus hängt jetzt am Balkon – und er erzählt es jedem.“</p>
+        <footer>— Mama von Jonas, 8</footer>
+      </blockquote>
+      <div class="team">
+        <h2>Die Werkstatt-Leute</h2>
+        <div class="person">
+          <img src="images/lena.svg" alt="" width="72" height="72">
+          <div><h3>Lena Hofer</h3><p>Keramikerin, leitet Töpfern und Kleine Künstler.</p></div>
+        </div>
+        <div class="person">
+          <img src="images/tobias.svg" alt="" width="72" height="72">
+          <div><h3>Tobias Krenn</h3><p>Tischler, zuständig für alles mit Holz und Nägeln.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="fragen" class="section faq">
+      <header class="section-head">
+        <p class="eyebrow">Häufige Fragen</p>
+        <h2>Gut zu wissen</h2>
+      </header>
+      <details>
+        <summary>Ist echtes Werkzeug nicht gefährlich?</summary>
+        <p>Wir arbeiten mit kindgerechten Sägen, Schutzbrillen und höchstens 8 Kindern pro Gruppe. Jedes Werkzeug wird vorher gezeigt und geübt.</p>
+      </details>
+      <details>
+        <summary>Kann mein Kind zuerst ausprobieren?</summary>
+        <p>Ja, eine Schnupperstunde kostet € 15 und wird beim Kursbeitrag angerechnet.</p>
+      </details>
+      <details>
+        <summary>Was soll mein Kind anziehen?</summary>
+        <p>Kleidung, die schmutzig werden darf. Schürzen und Schutzbrillen stellen wir.</p>
+      </details>
+      <details>
+        <summary>Gibt es Geschwisterrabatt?</summary>
+        <p>Ja, das zweite Kind bekommt 10 % auf den Kursbeitrag.</p>
+      </details>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="kontakt" class="section contact">
+      <div class="contact-card">
+        <p class="eyebrow">Kontakt &amp; Öffnungszeiten</p>
+        <h2>Komm vorbei!</h2>
+        <address>
+          <strong>Kinderwerkstatt Lindenhof</strong><br>
+          Lindengasse 12<br>
+          1070 Wien
+        </address>
+        <p>Telefon: <a href="tel:+4312345678">+43 1 234 5678</a><br>
+           E-Mail: <a href="mailto:hallo@example.com">hallo@example.com</a></p>
+        <table class="hours">
+          <tr><th>Di–Fr</th><td>14:00–18:30</td></tr>
+          <tr><th>Sa</th><td>09:30–13:00</td></tr>
+          <tr><th>So, Mo</th><td>geschlossen</td></tr>
+        </table>
+        <p class="small">U3 Neubaugasse, 4 Minuten zu Fuß. Kinderwagen-Abstellplatz im Hof.</p>
+      </div>
+      <img class="map" src="images/map.svg" alt="Lageplan: Lindengasse 12 nahe U3 Neubaugasse" width="420" height="360">
     </section>
   </main>
 
-  <footer>© 2026 Kinderwerkstatt Lindenhof (Platzhalter) · Impressum · Datenschutz</footer>
+  <footer class="foot">
+    <img src="images/logo.svg" alt="" width="32" height="32">
+    <p>© 2026 Kinderwerkstatt Lindenhof · Lindengasse 12, 1070 Wien · <a href="#">Impressum</a> · <a href="#">Datenschutz</a></p>
+  </footer>
 </body>
 </html>
